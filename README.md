@@ -41,14 +41,6 @@
   <img src="https://img.shields.io/badge/Micro--C_Embedded-orange?style=for-the-badge&logo=microchip&logoColor=white" />
 </p>
 
-### 🔗 APIs & AI Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Groq_API-FF4500?style=for-the-badge&logo=groq&logoColor=white" />
-  <img src="https://img.shields.io/badge/Brevo_API-0092FF?style=for-the-badge&logo=sendinblue&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Agents-A855F7?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-
 ### 🗄️ Databases & Tools
 
 <p align="left">
@@ -57,6 +49,7 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
 </p>
 
 ---
@@ -125,6 +118,9 @@
 ## 🤝 Connect with Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/tounsi-mariam-6a22933ab/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="mailto:mariemj873@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
